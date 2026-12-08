@@ -6,6 +6,12 @@ versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- notediff is retired and superseded by
+  [Based](https://github.com/AverniteDF/based); the README, user
+  documentation, design notes and installer now say so.
+
 ## [1.6.0] - 2026-11-24
 
 ### Added

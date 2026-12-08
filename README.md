@@ -1,5 +1,11 @@
 # notediff
 
+> [!IMPORTANT]
+> **notediff is retired.** It has been superseded by
+> [Based](https://github.com/AverniteDF/based), a tabbed Linux editor with
+> per-tab baseline comparison. notediff 1.6.0 is the final release and gets no
+> further updates; existing installs keep working.
+
 A single-user desktop editor for plaintext and Markdown with a
 baseline-comparison **Diff Mode**. Built with Rust, GTK 4, libadwaita and
 GtkSourceView 5 for Linux.
@@ -151,6 +157,7 @@ tooltips. New Window remains available.
 - [Releasing](docs/releasing.md) — versioning, release checks and publishing.
 - [Changelog](CHANGELOG.md)
 - [GitHub repository](https://github.com/AverniteDF/notediff)
+- [Based — the successor editor](https://github.com/AverniteDF/based)
 
 ## License
 

@@ -274,3 +274,6 @@ echo "  desktop: $DESKTOP_FILE"
 echo "  icon:    $ICON_FILE"
 echo "  scripts: $SCRIPTS_DIR"
 echo "  themes:  $THEMES_DIR"
+echo
+echo "Note: notediff is retired. Its successor is Based:"
+echo "  https://github.com/AverniteDF/based"

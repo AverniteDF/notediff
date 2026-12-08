@@ -1,5 +1,9 @@
 # Using notediff
 
+> **Retired:** notediff is superseded by
+> [Based](https://github.com/AverniteDF/based). This guide describes the final
+> 1.6.0 behaviour.
+
 ## Using the editor
 
 **ChromeOS/Baguette focus:** Linux apps launched from the ChromeOS launcher may

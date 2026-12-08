@@ -2,6 +2,8 @@
 
 **Product:** `notediff`, a single-user desktop text editor for plaintext and Markdown with a baseline-comparison “Diff Mode”.
 
+**Status:** retired. `notediff` is superseded by [Based](https://github.com/AverniteDF/based), a tabbed successor with per-tab Diff Mode. The 1.6.0 design described here is frozen; new work happens in Based.
+
 **Platform:** Linux with GTK 4.18, libadwaita 1.7 and GtkSourceView 5.16 or newer. Developed and tested on Debian 13 (trixie), including the ChromeOS Linux environment. Ubuntu 24.04 is too old for the required GTK features.
 
 **Audience:** users and contributors. This document describes the design and the decisions behind it.

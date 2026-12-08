@@ -1,5 +1,9 @@
 # Development
 
+**Status:** `notediff` is retired and superseded by
+[Based](https://github.com/AverniteDF/based). No new features are planned here;
+the notes below describe the final 1.6.0 tree.
+
 See [`design.md`](design.md) for the product design and [`usage.md`](usage.md)
 for user-facing behaviour.
 
